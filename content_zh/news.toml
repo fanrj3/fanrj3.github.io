@@ -1,4 +1,8 @@
 [[news]]
+date = "2026-12"
+content = "我们的论文 **[GeoMoE](https://fanrj3.github.io/GeoMoE/)** 已被 **AAAI 2027** 录用。"
+
+[[news]]
 date = "2026-08"
 content = "我们的论文 **GeoMoE** 已发布于 [arXiv](https://arxiv.org/pdf/2608.01060)，并公开了[代码](https://github.com/fanrj3/GeoMoE)、[项目主页](https://fanrj3.github.io/GeoMoE/)和 [VIGOR-M 数据集](https://huggingface.co/datasets/Frank0666/VIGOR-M)"
 

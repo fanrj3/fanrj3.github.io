@@ -3,7 +3,7 @@ title = "项目"
 description = "研究系统、交互实验与开源工具。每个条目直接连接项目主页、代码仓库、论文或在线演示。"
 
 [[items]]
-title = "GeoMoE"
+title = "[AAAI 2027] GeoMoE"
 subtitle = "跨视角地理定位"
 date = "2026"
 image = "/papers/geomoe_overview.png"

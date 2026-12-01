@@ -3,7 +3,7 @@ title = "Projects"
 description = "Research systems, interactive experiments, and open-source tools. Each entry points to the artifact itself: a project page, repository, paper, or live demo."
 
 [[items]]
-title = "GeoMoE"
+title = "[AAAI 2027] GeoMoE"
 subtitle = "Cross-view geo-localization"
 date = "2026"
 image = "/papers/geomoe_overview.png"

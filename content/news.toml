@@ -1,4 +1,8 @@
 [[news]]
+date = "2026-12"
+content = "Our paper **[GeoMoE](https://fanrj3.github.io/GeoMoE/)** has been accepted to **AAAI 2027**."
+
+[[news]]
 date = "2026-08"
 content = "Our paper **GeoMoE** is available on [arXiv](https://arxiv.org/pdf/2608.01060), with [code](https://github.com/fanrj3/GeoMoE), a [project page](https://fanrj3.github.io/GeoMoE/), and the [VIGOR-M dataset](https://huggingface.co/datasets/Frank0666/VIGOR-M)"
 

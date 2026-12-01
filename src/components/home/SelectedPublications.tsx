@@ -63,7 +63,7 @@ export default function SelectedPublications({ publications, title, enableOnePag
                             <p className="text-sm text-neutral-600 dark:text-neutral-500 mb-2">
                                 {pub.status === 'under-review'
                                     ? formatPublicationDate(pub.year, pub.month, locale)
-                                    : pub.journal || pub.conference}
+                                    : pub.journal || `${pub.conference} ${pub.year}`}
                             </p>
                         )}
                         {(pub.status === 'under-review' ? pub.summary : pub.description) && (
